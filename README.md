@@ -11,8 +11,8 @@ Outside work: music technology (MIDI controllers, DMX lighting, live audio) and 
 Write-ups of things I've built, fixed or figured out.
 
 <!-- BLOG-POST-LIST:START -->
-- [WSL2 Setup, Part 1: Zsh](https://jamesfry.com/notes/wsl2-setup-zsh/)
 - [WSL2 Setup, Part 2: VS Code, Maven and AWS CodeArtifact](https://jamesfry.com/notes/wsl2-vscode-codeartifact/)
+- [WSL2 Setup, Part 1: Zsh](https://jamesfry.com/notes/wsl2-setup-zsh/)
 - [XTA DP448: LCD Module Replacement](https://jamesfry.com/notes/xta-dp448-lcd-replacement/)
 <!-- BLOG-POST-LIST:END -->
 
