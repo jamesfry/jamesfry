@@ -11,6 +11,7 @@ Outside work: music technology (MIDI controllers, DMX lighting, live audio) and 
 Write-ups of things I've built, fixed or figured out.
 
 <!-- BLOG-POST-LIST:START -->
+- [Soundcraft Ui24R: Audio Dropouts and the Cooling Fix](https://jamesfry.com/notes/soundcraft-ui24r-audio-dropouts/)
 - [WSL2 Setup, Part 2: VS Code, Maven and AWS CodeArtifact](https://jamesfry.com/notes/wsl2-vscode-codeartifact/)
 - [WSL2 Setup, Part 1: Zsh](https://jamesfry.com/notes/wsl2-setup-zsh/)
 - [XTA DP448: LCD Module Replacement](https://jamesfry.com/notes/xta-dp448-lcd-replacement/)
